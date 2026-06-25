@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vigilant-matsumoto-35ce82570d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: vigilant-matsumoto-35ce82570d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
